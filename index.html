@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nguyen Duy Quang — Senior Backend Engineer</title>
 <style>
-  :root{--bg:#07060f;--text:#b4b1c9;--head:#fff;--a:#8b5cf6;--b:#ec4899;--c:#22d3ee;--glass:rgba(255,255,255,.05);--line:rgba(255,255,255,.12)}
+  :root{--bg:#0c0a05;--text:#c9c2ac;--head:#fff;--a:#d4a017;--b:#ffd75e;--c:#fff1b8;--glass:rgba(255,255,255,.05);--line:rgba(255,255,255,.12)}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
@@ -17,7 +17,7 @@
   .blob.three{background:var(--c);bottom:-220px;left:20%;animation-delay:-10s;opacity:.2}
   @keyframes drift{to{transform:translate(90px,70px) scale(1.15)}}
   .progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--a),var(--b),var(--c));z-index:20}
-  nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:6px;background:rgba(12,10,24,.75);border:1px solid var(--line);border-radius:99px;backdrop-filter:blur(12px);z-index:10;white-space:nowrap}
+  nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:6px;background:rgba(22,18,8,.78);border:1px solid var(--line);border-radius:99px;backdrop-filter:blur(12px);z-index:10;white-space:nowrap}
   nav a{padding:7px 16px;border-radius:99px;font-size:.86rem;font-weight:600}
   nav a:hover{background:var(--glass);color:#fff}
   .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
@@ -30,8 +30,8 @@
   @keyframes blink{50%{opacity:0}}
   .lead{max-width:52ch;margin-top:12px}
   .btn{display:inline-block;margin:32px 6px 0;padding:13px 28px;border-radius:99px;font-weight:700;color:#fff;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
-  .btn.main{background:linear-gradient(90deg,var(--a),var(--b));border-color:transparent}
-  .btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(139,92,246,.45)}
+  .btn.main{background:linear-gradient(90deg,var(--a),var(--b));border-color:transparent;color:#1c1503}
+  .btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(212,160,23,.45)}
   .marquee{overflow:hidden;border-block:1px solid var(--line);padding:16px 0;white-space:nowrap}
   .marquee div{display:inline-block;animation:slide 25s linear infinite;font-weight:700;color:#fff;letter-spacing:.06em}
   .marquee span{margin:0 24px}
@@ -44,7 +44,7 @@
   .stats b{display:block;font-size:3.4rem;line-height:1.2}
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
   .project{position:relative;overflow:hidden;transition:border-color .3s}
-  .project::before{content:"";position:absolute;inset:0;background:radial-gradient(320px circle at var(--x,50%) var(--y,50%),rgba(139,92,246,.28),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
+  .project::before{content:"";position:absolute;inset:0;background:radial-gradient(320px circle at var(--x,50%) var(--y,50%),rgba(255,215,94,.22),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
   .project:hover{border-color:var(--a)}
   .project:hover::before{opacity:1}
   .num{font-weight:800;font-size:.85rem;color:var(--c)}
